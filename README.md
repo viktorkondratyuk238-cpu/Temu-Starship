@@ -8,3 +8,4 @@ this is the rocket shape ill use.<img width="697" height="282" alt="image" src="
 its kept stable by a 3mm launch rod and its fins, it is fully 3d printable, and slows down the fall with a streamer. it is printed in 2 parts:the main body which is printed from a strong plastic like PETG or ABS, and the nosecone thats out of TPU. it stands abt 10cm tall.
 im expecting an apoapsis of about 200 meters above the surface.
 i will launch it using the detonator that comes with the motor, and a custom made detonating device with multiple layers of safety, with it i will be able to launch it from 5 meters away which is a safe distance.
+here is a schematic for the detonating device <img width="637" height="350" alt="image" src="https://github.com/user-attachments/assets/9974f253-6426-487e-90d8-b95cc643b06b" />
