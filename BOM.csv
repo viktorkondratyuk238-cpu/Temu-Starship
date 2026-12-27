@@ -1,0 +1,11 @@
+Item,Specification,Notes
+Filament (option 1),TPU,
+Filament (option 2),PETG or any strong filament,"e.g. CF PETG or ABS"
+Motor,A3-4T,
+Streamer,Recovery streamer,Not the Twitch kind
+Detonator (launch controller),Ready-made or custom,Custom version uses the parts below
+Battery (custom detonator),At least 3V,
+Push switch (custom detonator),SW push,
+Toggle switch (custom detonator),SW SPDT,
+Wire (custom detonator),10 m,
+Launch rod,"3 mm metal rod, at least 50 cm",
